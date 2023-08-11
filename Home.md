@@ -1,4 +1,4 @@
 The ntsworkflow wiki 
 
 ## Topics
-* Joint Spectral Library
+* [[Spectral library for screening]]
