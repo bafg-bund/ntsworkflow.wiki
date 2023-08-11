@@ -1,0 +1,5 @@
+Design and usage of the spectral library is reported in [Jewell et al. (2019)](https://doi.org/10.1002/rcm.8541):
+
+
+![The structure of the SQLite database](https://github.com/bafg-bund/ntsworkflow/assets/36325144/a573a041-85a6-4722-bd7a-65aae7f2ce27)
+
