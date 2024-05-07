@@ -1,6 +1,6 @@
 # Introduction
 
-Data evaluation using the MS^2^ spectral library is carried out in the command line and visualization of the results can be accessed using `shiny`. This document briefly outlines the procedure. For more details of the specific R functions please refer to the documentation in the ntsworkflow package.
+Data evaluation using the MS<sup>2</sup> spectral library is carried out in the command line and visualization of the results can be accessed using `shiny`. This document briefly outlines the procedure. For more details of the specific R functions please refer to the documentation in the ntsworkflow package.
 
 # Step-by-step guide
 ## Step 1 
@@ -87,9 +87,8 @@ There is also a table of IS integration results.
 knitr::kable(test$ISresults[, 1:5], caption = "IS integration results")
 ```
 
-In the MS^2^ spectrum, the score is from 0 to 1000 and represents how good the match is (dot_product algorithm "purity").[^1]  
+In the MS<sup>2</sup> spectrum, the score is from 0 to 1000 and represents how good the match is (dot_product algorithm "purity").[^1]  
 
-[^1]: Sokolow S, Karnofsky J, Gustafson P. The Finnigan Library Search Program, 1978.
 
 # Viewing the results 
 
@@ -108,15 +107,15 @@ You can see your uploaded files and some metadata about your current dbscreening
 You can select a compound and then click on the view tab to see the spectra.
 
 ## View
-Here you can see the EIC, MS^1^ and MS^2^ spectrum of the selected peak from the peak list tab. You can also directly enter peak ID at the top or scroll through all the peaks using the mouse.
+Here you can see the EIC, MS<sup>1</sup> and MS<sup>2</sup> spectrum of the selected peak from the peak list tab. You can also directly enter peak ID at the top or scroll through all the peaks using the mouse.
 
 ![The View tab](images/view.png){#id .class width=800px}
 
-You can see a comparison between the MS^1^ spectrum of the selected peak and the database...
+You can see a comparison between the MS<sup>1</sup> spectrum of the selected peak and the database...
 
 ![The View tab second part](images/view2.png){#id .class width=800px}
 
-... and the comparison between the MS^2^ spectrum and the database
+... and the comparison between the MS<sup>2</sup> spectrum and the database
 
 ## IS
 Here the results of the IS integration are displayed.
@@ -125,7 +124,7 @@ Here the results of the IS integration are displayed.
 The peak area, peak width and RT stability are given for all IS in all samples.
 
 ## Trend
-This tab shows the intensity (area or height) changes of all the compounds in all samples. There is also the option to show normalized values according to a specific IS. Dark blue means the compound was identified in this sample by MS^2^. Light blue means this peak area is obtained by reintegration (see below). Red means there is no IS found in this sample so the IS area is estimated based on previous analysis. By zooming into the chart a peak is selected (yellow background), this peak can then be viewed in the view tab.
+This tab shows the intensity (area or height) changes of all the compounds in all samples. There is also the option to show normalized values according to a specific IS. Dark blue means the compound was identified in this sample by MS<sup>2</sup>. Light blue means this peak area is obtained by reintegration (see below). Red means there is no IS found in this sample so the IS area is estimated based on previous analysis. By zooming into the chart a peak is selected (yellow background), this peak can then be viewed in the view tab.
 
 ![The Trend tab](images/trend.png){#id .class width=800px}
 
@@ -165,7 +164,7 @@ test$peakList <- test$peakList[!is.na(test$peakList$int_a), ]
 ```
 
 # Reintegration
-Sometimes the MS^2^ is not acquired and the compound is not detected one of the samples in a long series. You can reintegrate all samples using only the exact mass and RT of each detected suspect. In this fashion no MS^2^ comparison is done. This is only to get better trends. Be aware that if no peak is present, the program will still try to integrate the noise, so there will sometimes be a "baseline" intensity.  
+Sometimes the MS<sup>2</sup> is not acquired and the compound is not detected one of the samples in a long series. You can reintegrate all samples using only the exact mass and RT of each detected suspect. In this fashion no MS<sup>2</sup> comparison is done. This is only to get better trends. Be aware that if no peak is present, the program will still try to integrate the noise, so there will sometimes be a "baseline" intensity.  
 ```
 test$reIntegrate()
 ```
@@ -201,3 +200,6 @@ To save any table in the report object as a csv file, use `write.csv`. For Germa
 ```
 write.csv(test$peakList, file = "new_peaklist.csv")
 ```
+
+
+[^1]: Sokolow S, Karnofsky J, Gustafson P. The Finnigan Library Search Program, 1978.
