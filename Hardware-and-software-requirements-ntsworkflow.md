@@ -16,7 +16,7 @@ openjdk version "1.8.0_302"
 OpenJDK Runtime Environment (build 1.8.0_302-b08)
 OpenJDK 64-Bit Server VM (build 25.302-b08, mixed mode)
 ```
-- **Bash*
+- **Bash**
 ```
 GNU bash, version 4.2.46(2)-release (x86_64-redhat-linux-gnu)
 ```
