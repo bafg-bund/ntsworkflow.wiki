@@ -4,23 +4,23 @@ ntsworkflow has been tested with laptops and desktop PCs. For practical use, the
 
 Further information about software running on the current server is included below.
 
-## R
+- **R**
 ```
 R version 4.3.0 (2023-04-21) -- "Already Tomorrow"
 Copyright (C) 2023 The R Foundation for Statistical Computing
 Platform: x86_64-pc-linux-gnu (64-bit)
 ```
-## Java
+- **Java**
 ```
 openjdk version "1.8.0_302"
 OpenJDK Runtime Environment (build 1.8.0_302-b08)
 OpenJDK 64-Bit Server VM (build 25.302-b08, mixed mode)
 ```
-## Bash
+- **Bash*
 ```
 GNU bash, version 4.2.46(2)-release (x86_64-redhat-linux-gnu)
 ```
-## Python
+- **Python**
 ```
 Python 3.10.5 (main, Jul 12 2022, 21:50:52) [GCC 8.3.1 20190311 (Red Hat 8.3.1-3)] on linux
 ```
