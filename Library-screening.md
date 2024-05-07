@@ -87,7 +87,7 @@ There is also a table of IS integration results.
 knitr::kable(test$ISresults[, 1:5], caption = "IS integration results")
 ```
 
-In the MS<sup>2</sup> spectrum, the score is from 0 to 1000 and represents how good the match is (dot_product algorithm "purity").[^1]  
+In the MS<sup>2</sup> spectrum, the score is from 0 to 1000 and represents how good the match is (dot_product algorithm "purity").<sup>1</sup>  
 
 
 # Viewing the results 
@@ -102,18 +102,19 @@ There are several tabs:
 You can see your uploaded files and some metadata about your current dbscreening. These images are from a full data evaluation and not the example shown above.
 
 ## Peak list
-![The Peaklist tab](images/peaklist.png){#id .class width=800px}
+![The Peaklist tab](https://github.com/bafg-bund/ntsworkflow/blob/7b7459cdd5a79b91abca4ce15d8c3da836340ba1/vignettes/images/peaklist.png)
 
 You can select a compound and then click on the view tab to see the spectra.
 
 ## View
 Here you can see the EIC, MS<sup>1</sup> and MS<sup>2</sup> spectrum of the selected peak from the peak list tab. You can also directly enter peak ID at the top or scroll through all the peaks using the mouse.
 
-![The View tab](images/view.png){#id .class width=800px}
+![The View tab](https://github.com/bafg-bund/ntsworkflow/blob/7b7459cdd5a79b91abca4ce15d8c3da836340ba1/vignettes/images/view.png)
+
 
 You can see a comparison between the MS<sup>1</sup> spectrum of the selected peak and the database...
 
-![The View tab second part](images/view2.png){#id .class width=800px}
+![The View tab second part](https://github.com/bafg-bund/ntsworkflow/blob/7b7459cdd5a79b91abca4ce15d8c3da836340ba1/vignettes/ images/view2.png)
 
 ... and the comparison between the MS<sup>2</sup> spectrum and the database
 
@@ -126,12 +127,12 @@ The peak area, peak width and RT stability are given for all IS in all samples.
 ## Trend
 This tab shows the intensity (area or height) changes of all the compounds in all samples. There is also the option to show normalized values according to a specific IS. Dark blue means the compound was identified in this sample by MS<sup>2</sup>. Light blue means this peak area is obtained by reintegration (see below). Red means there is no IS found in this sample so the IS area is estimated based on previous analysis. By zooming into the chart a peak is selected (yellow background), this peak can then be viewed in the view tab.
 
-![The Trend tab](images/trend.png){#id .class width=800px}
+![The Trend tab](https://github.com/bafg-bund/ntsworkflow/blob/7b7459cdd5a79b91abca4ce15d8c3da836340ba1/vignettes/ images/trend.png)
 
 ## Settings
 The last tab shows the settings of this dbscreening
 
-![The settings tab](images/settings.png){#id .class width=800px}
+![The settings tab](https://github.com/bafg-bund/ntsworkflow/blob/7b7459cdd5a79b91abca4ce15d8c3da836340ba1/vignettes/ images/settings.png)
 
 # False positives
 
@@ -202,4 +203,4 @@ write.csv(test$peakList, file = "new_peaklist.csv")
 ```
 
 
-[^1]: Sokolow S, Karnofsky J, Gustafson P. The Finnigan Library Search Program, 1978.
+<sup>1</sup>: Sokolow S, Karnofsky J, Gustafson P. The Finnigan Library Search Program, 1978.
