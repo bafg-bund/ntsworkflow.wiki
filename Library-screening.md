@@ -97,7 +97,7 @@ To view all the results in an interactive environment run the visualisation app 
 There are several tabs:
 
 ## Overview
-![The Overview tab](images/overview.png){#id .class width=800px}
+![The Overview tab](https://github.com/bafg-bund/ntsworkflow/blob/7b7459cdd5a79b91abca4ce15d8c3da836340ba1/vignettes/images/overview.png)
 
 You can see your uploaded files and some metadata about your current dbscreening. These images are from a full data evaluation and not the example shown above.
 
@@ -114,7 +114,7 @@ Here you can see the EIC, MS<sup>1</sup> and MS<sup>2</sup> spectrum of the sele
 
 You can see a comparison between the MS<sup>1</sup> spectrum of the selected peak and the database...
 
-![The View tab second part](https://github.com/bafg-bund/ntsworkflow/blob/7b7459cdd5a79b91abca4ce15d8c3da836340ba1/vignettes/ images/view2.png)
+![The View tab second part](https://github.com/bafg-bund/ntsworkflow/blob/7b7459cdd5a79b91abca4ce15d8c3da836340ba1/vignettes/images/view2.png)
 
 ... and the comparison between the MS<sup>2</sup> spectrum and the database
 
@@ -127,12 +127,12 @@ The peak area, peak width and RT stability are given for all IS in all samples.
 ## Trend
 This tab shows the intensity (area or height) changes of all the compounds in all samples. There is also the option to show normalized values according to a specific IS. Dark blue means the compound was identified in this sample by MS<sup>2</sup>. Light blue means this peak area is obtained by reintegration (see below). Red means there is no IS found in this sample so the IS area is estimated based on previous analysis. By zooming into the chart a peak is selected (yellow background), this peak can then be viewed in the view tab.
 
-![The Trend tab](https://github.com/bafg-bund/ntsworkflow/blob/7b7459cdd5a79b91abca4ce15d8c3da836340ba1/vignettes/ images/trend.png)
+![The Trend tab](https://github.com/bafg-bund/ntsworkflow/blob/7b7459cdd5a79b91abca4ce15d8c3da836340ba1/vignettes/images/trend.png)
 
 ## Settings
 The last tab shows the settings of this dbscreening
 
-![The settings tab](https://github.com/bafg-bund/ntsworkflow/blob/7b7459cdd5a79b91abca4ce15d8c3da836340ba1/vignettes/ images/settings.png)
+![The settings tab](https://github.com/bafg-bund/ntsworkflow/blob/7b7459cdd5a79b91abca4ce15d8c3da836340ba1/vignettes/images/settings.png)
 
 # False positives
 
