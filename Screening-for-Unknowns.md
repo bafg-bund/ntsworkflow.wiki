@@ -1,3 +1,13 @@
+## Concept
+
+**Basic Workflow**
+```mermaid
+flowchart LR
+  Load samples —-> Chrom. peak-picking —-> Alignment —-> Blank correction —-> Annotation
+  id1[(Spectral library)] —-> Annotation
+```
+
+
 ## Walk-through
 
 After loading the package with `library(ntsworkflow)`, to start data evaluation use the command `runPeakPicking()`. 
@@ -18,7 +28,7 @@ After files are loaded, you can view their contents by selecting the `TIC` or `X
 
 To start peak-picking, select the `Peak Picking` tab. Here are are a number of settings which need to be set and optimized for each LC or GC method and MS type. 
 
-#### Mass range, RT range
+#### m/z range, *t*<sub>R</sub> range
 These are the ranges in the m/z and time domain in which you want the algorithm to look for peaks.
 
 #### m/z step
@@ -27,7 +37,7 @@ This is the binning step used to generate EICs (extracted ion chromatograms). An
 #### Min. Intensity
 Peaks below this intensity (height of highest spectral centroid) will not be considered. 
 
-The minimum intensity can also be calculated dynamically for each sample using an internal standard. Select `Derive min. intensity from internal standard` and give the mass and RT (with tolerances) to find this peak. Then say how to set the min. intensity relative to this peak. *Note:* blanks must also contain internal standard.   
+The minimum intensity can also be calculated dynamically for each sample using an internal standard. Select `Derive min. intensity from internal standard` and give the mass and *t*<sub>R</sub> (with tolerances) to find this peak. Then say how to set the min. intensity relative to this peak. *Note:* blanks must also contain internal standard.   
 
 #### S/N
 Peaks with signal-to-noise ratio below this value will not be considered.
