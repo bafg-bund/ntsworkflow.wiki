@@ -4,7 +4,7 @@ After loading the package with `library(ntsworkflow)`, to start data evaluation 
 
 ### Selecting MS data files for processing
 
-LC/GC-HRMS data-files must be previously converted to `*.mzML` or `*.mzXML` format. For optimal performance, these files should contain only centroid spectra. `ntsworkflow` is designed to work with MS and MS^2^ spectra whereby MS^2^ are acquired in data-dependent mode.
+LC/GC-HRMS data-files must be previously converted to `*.mzML` or `*.mzXML` format. For optimal performance, these files should contain only centroid spectra. `ntsworkflow` is designed to work with MS and MS<sup>2</sup> spectra whereby MS<sup>2</sup> are acquired in data-dependent mode.
 
 To select files click `Add Sample` and use the dialog. You can select more than one file by holding shift or Ctrl while selecting. The dialog will open automatically in your current working directory.
 
@@ -44,7 +44,7 @@ Use batch processing to process a large number of samples. The batch processing 
 
 ### Feature alignment
 
-Features are aligned across multiple files under the tab "Alignment/Table" with the "Align Features" button. This algorithm starts by taking the first feature of the first sample and examines all other samples for features which fulfill the alignment parameters defined (m/z and *t*~R~ tolerance. Of all these candidate features the most intense one is chosen and subsequently the first step is repeated using this feature as a starting point (since it is assumed that the more intense feature most accurately represents the correct m/z and *t*~R~). This process is repeated for the remaining non-aligned features in all samples. Features are aligned in the *alignment table* showing the average m/z and *t*~R~ and the intensities for this aligned feature in all the samples. Clicking on a row will show the overlay of EICs, the intensity profile and the overlay of MS^2^ spectra.
+Features are aligned across multiple files under the tab "Alignment/Table" with the "Align Features" button. This algorithm starts by taking the first feature of the first sample and examines all other samples for features which fulfill the alignment parameters defined (m/z and *t*~R~ tolerance. Of all these candidate features the most intense one is chosen and subsequently the first step is repeated using this feature as a starting point (since it is assumed that the more intense feature most accurately represents the correct m/z and *t*<sub>R</sub>. This process is repeated for the remaining non-aligned features in all samples. Features are aligned in the *alignment table* showing the average m/z and *t*<sub>R</sub> and the intensities for this aligned feature in all the samples. Clicking on a row will show the overlay of EICs, the intensity profile and the overlay of MS<sup>2</sup> spectra.
 
 ### Normalization
 
