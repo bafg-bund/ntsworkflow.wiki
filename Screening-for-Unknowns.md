@@ -1,3 +1,5 @@
+The screening workflow for unknowns can be controlled using a shiny-based GUI which is described in the walk-through, below. The CLI is available but currently not fully documented.
+
 ## Concept
 
 **Basic Workflow**
@@ -9,6 +11,11 @@ flowchart LR
         library")]-->Annotation
 ```
 
+- Load samples: mzXML samples are loaded into the app
+- Chrom. peak-picking: Build the peak table
+- Alignment: Group similar features across samples
+- Blank correction: Remove lab-background features
+- Annotation: Label features with compound name if match found in library
 
 ## Walk-through
 
