@@ -1,10 +1,12 @@
 ## Concept
 
 **Basic Workflow**
+
 ```mermaid
 flowchart LR
-  Load samples —-> Chrom. peak-picking —-> Alignment —-> Blank correction —-> Annotation
-  id1[(Spectral library)] —-> Annotation
+  id1(Load samples)-->id2[Chrom. peak-picking]-->id3[Alignment]-->id4[Blank correction]-->Annotation-->id6(CSV export)
+  id5[("Spectral 
+        library")]-->Annotation
 ```
 
 
